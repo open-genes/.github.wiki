@@ -1,5 +1,7 @@
 ## Roles
 
+We need your help to make this project a success. Here are some ways you can contribute.
+
 ### Biologists
 
 Contribute to the most important part of Open Genes — biology and data analysis! <br>
