@@ -48,12 +48,12 @@ JavaScript, TypeScript, Angular 13, RxJs, Angular Material, HTML5, CSS3, SCSS, J
 
 #### Back-end stack
 
-##### PHP, [Headless CMS](https://github.com/open-genes/open-genes-cms), DB and migrations, console scripts
-
+##### [Headless CMS](https://github.com/open-genes/open-genes-cms)
+DB and migrations, console scripts <br>
 PHP 7.2, Yii2, Composer, Xdebug, MySQL, nginx, Bash, Docker
 
-##### Python, [API](https://github.com/open-genes/open-genes-backend), console scripts
-
+##### [API](https://github.com/open-genes/open-genes-backend)
+Python, console scripts  <br>
 Python 3, FastAPI, pydantic, pandas, MySQL 8, nginx, Docker
 
 ---
