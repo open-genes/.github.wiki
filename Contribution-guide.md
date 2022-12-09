@@ -5,12 +5,12 @@ We need your help to make this project a success. Here are some ways you can con
 ### Biologists
 
 Contribute to the most important part of Open Genes — biology and data analysis! <br>
-You will generate datasets and fill forms for each study and experiment. 
-We will teach you how to collect data from studies according to our criteria and will provide you detailed instruction. <br>
+We will teach you how to collect data from studies according to our criteria and will provide you with detailed instruction. <br>
 You can:
 
 - Collect, structure and add studies data from publications to our database using CMS for biologists
 - Perform analysis based on Open Genes data
+- Fill forms for each study and experiment
 - Generate datasets for data related to genes in our database
 
 ---
