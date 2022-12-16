@@ -90,3 +90,14 @@ You will:
 - Develop UI design for desktop and mobile devices
 - Improve existing design, work with Storybook and Figma to develop our design system
 - We are searching for illustrators who can draw vector images for UI, articles and social media
+
+## Workflow
+
+### Workflow for developers
+
+1. Fork the repository you want to work on.
+2. Create a new branch from the `develop` branch. Name it after the issue number (e.g. `194` or `193-fix-change-detection-bug`).
+3. Test your results before you finish the task.
+4. When you're done, push the changes to your branch. Create a PR from your branch to the develop branch. If you have any questions, feel free to discuss the issue on the pull request page or message your reviewer directly.
+5. The project manager will merge into the `develop` branch if everything looks good. During the code review, you may be asked to fix or improve something in your code.
+6. Once merged into `develop`, the changes will be pushed to the `master` branch.
