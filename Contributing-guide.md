@@ -1,3 +1,25 @@
+## Code of conduct
+
+1. We do not accept any contribution from contributors who are supporting Russian government and occupation of Ukraine’s territories. We take this stance as we believe in the sovereignty of Ukraine and its right to self-determination. We stand against Putin's tyranny, the war, and the killing of innocent Ukrainians.
+
+2. Respect the opinions and work of others.
+
+3. Be mindful of the language you use in discussions, comments, and other forms of communication.
+
+4. Refrain from engaging in any form of discrimination or harassment, including but not limited to age, gender, race, religion, sexual orientation, and disability.
+
+5. Respect the privacy and confidentiality of other contributors.
+
+6. Respect the intellectual property rights of others and refrain from engaging in any form of plagiarism or copyright infringement when writing code or using data.
+
+7. Do not use our discussions, issues or comments for any unethical activities.
+
+8. Refrain from any form of spamming or unsolicited advertising.
+
+9. Refrain from any form of harassment or bullying, including but not limited to unwelcome comments, threats, or violence.
+
+10. Respect the terms of service and other policies established by GitHub.
+
 ## Roles
 
 We need your help to make this project a success. Here are some ways you can contribute.
