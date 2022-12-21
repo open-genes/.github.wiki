@@ -2,7 +2,7 @@
 
 Contribute to the most important part of Open Genes — biology and data analysis! <br>
 We will teach you how to collect data from studies according to our criteria and will provide you with detailed
-instruction. <br>
+instruction.
 
 #### How you can contribute:
 
@@ -29,7 +29,7 @@ Help us writing documentation for Open Genes infrastructure and features.
 
 We need enthusiasts who can help us interact with a community. We have many things to do to start communicting with our
 potential contributors. For example our core team has many tasks in a private Jira that we want to transfer to public
-Issues section on GitHub. <br>
+Issues section on GitHub.
 
 #### How you can contribute:
 
@@ -42,7 +42,7 @@ Issues section on GitHub. <br>
 
 ### Developers
 
-Take part in Open Genes development on Back-end or Front-end! <br>
+Take part in Open Genes development on Back-end or Front-end!
 
 #### How you can contribute:
 
@@ -76,8 +76,9 @@ Python 3, FastAPI, pydantic, pandas, MySQL 8, nginx, Docker
 
 ### Designers
 
-Take part in UI/UX or draw illustrations for our social media and apps! <br>
-You will:
+Take part in UI/UX or draw illustrations for our social media and apps!
+
+#### How you can contribute:
 
 - Develop UI design for desktop and mobile devices
 - Improve existing design, work with Storybook and Figma to develop our design system
