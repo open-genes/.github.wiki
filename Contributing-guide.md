@@ -1,103 +1,67 @@
+## Your first contribution
+
+### Checklist
+
+- Please familiarize yourself with the Code of Conduct
+- Choose a role that suits you best
+- Communicate with your onboarding manager
+- Consider joining the chat group if it's of interest to you
+- Read about the workflow for your particular role and project
+- Start working on your project and ask any questions you may have along the way
+
 ## Code of conduct
 
-1. We do not accept any contribution from contributors who are supporting Russian government and occupation of Ukraine’s territories. We take this stance as we believe in the sovereignty of Ukraine and its right to self-determination. We stand against Putin's tyranny, the war, and the killing of innocent Ukrainians.
+[See Code of conduct](https://github.com/open-genes/.github/wiki/Code-of-conduct)
 
-2. Respect the opinions and work of others.
+## Team
 
-3. Be mindful of the language you use in discussions, comments, and other forms of communication.
+Open Genes has a core team and team of contributors who work together to develop solutions for collecting, structuring,
+and working with open data for genes associated with aging.
 
-4. Refrain from engaging in any form of discrimination or harassment, including but not limited to age, gender, race, religion, sexual orientation, and disability.
+The core team works on researching, developing, and testing new technologies and supporting current implementations,
+while the contributors help with the tasks and provide valuable feedback and insights to help refine the solutions. Core
+team also works to create educational resources to help Open Genes users and contributors learn how to use existing
+tools.
 
-5. Respect the privacy and confidentiality of other contributors.
+## Communications
 
-6. Respect the intellectual property rights of others and refrain from engaging in any form of plagiarism or copyright infringement when writing code or using data.
+Open Genes team uses the following channels to communicate:
 
-7. Do not use our discussions, issues or comments for any unethical activities.
+- GitHub for discussing pull issues and doing code reviews
+- Core team uses Jira for working on tasks
+- Zoom for calls and meetings
+- Telegram for messaging
 
-8. Refrain from any form of spamming or unsolicited advertising.
+Open Genes often communicates and collaborates with Open Longevity. Open Longevity uses the following channels to
+communicate:
 
-9. Refrain from any form of harassment or bullying, including but not limited to unwelcome comments, threats, or violence.
+- Notion for projects
+- Zoom for calls and meetings
+- Telegram for group chats and messaging
 
-10. Respect the terms of service and other policies established by GitHub.
+## Pesonalities
+
+You can reach out to Open Genes members regarding different questions. <br>
+[See Personalities](https://github.com/open-genes/.github/wiki/Personalities)
 
 ## Roles
 
-We need your help to make this project a success. Here are some ways you can contribute.
+We need your help to make this project a success. Here are some ways you can contribute. <br>
+[See Roles](https://github.com/open-genes/.github/wiki/Roles)
 
-### Biologists
+## Benefits
 
-Contribute to the most important part of Open Genes — biology and data analysis! <br>
-We will teach you how to collect data from studies according to our criteria and will provide you with detailed instruction. <br>
-You can:
+- Contributing to Open Genes you are creating a new generation of services for
+  biologists in the field of aging.
+- You will learn more about biological data and working in longevity and have a chance to apply new knowledge.
+- We try to make contribution a rewarding experience and create a community where everybody can grow and have fun.
 
-- Collect, structure and add studies data from publications to our database using CMS for biologists
-- Perform analysis based on Open Genes data
-- Fill forms for each study and experiment
-- Generate datasets for data related to genes in our database
+## Your onboarding
 
----
+[See Onboarding](https://github.com/open-genes/.github/wiki/Onboarding)
 
-### Technical writers
+## Some hints that may be useful
 
-Help us writing documentation for Open Genes infrastructure and features.
-- Write guidelines and share useful resources
+Please turn on "Display current local time" on your GitHub profile, so we could know what time works better to communicate with you
 
----
-
-### Project Managers
-
-We need enthusiasts who can help us interact with a community. We have many things to do to start communicting with 
-our potential contributors. For example our core team has many tasks in a private Jira that we want to transfer 
-to public Issues section on GitHub. <br>
-You will:
-
-- Help us describing our tasks in a more clear and detail way for new contributors
-- Onboard volunteers people getting involwed
-- Check tasks status and notify reviewers 
-
----
-
-### Developers
-
-Take part in Open Genes development on Back-end or Front-end! <br>
-You can:
-
-- Implement new features
-- Document the code, write unit tests
-- Fix bugs
-
-#### Front-end stack
-
-JavaScript, TypeScript, Angular 13, RxJs, Angular Material, HTML5, CSS3, SCSS, Jasmine
-
-#### Back-end stack
-
-##### [Headless CMS](https://github.com/open-genes/open-genes-cms)
-DB and migrations, console scripts <br>
-PHP 7.2, Yii2, Composer, Xdebug, MySQL, nginx, Bash, Docker
-
-##### [API](https://github.com/open-genes/open-genes-backend)
-Python, console scripts  <br>
-Python 3, FastAPI, pydantic, pandas, MySQL 8, nginx, Docker
-
----
-
-### Designers
-
-Take part in UI/UX or draw illustrations for our social media and apps! <br>
-You will:
-
-- Develop UI design for desktop and mobile devices
-- Improve existing design, work with Storybook and Figma to develop our design system
-- We are searching for illustrators who can draw vector images for UI, articles and social media
-
-## Workflow
-
-### Workflow for developers
-
-1. Fork the repository you want to work on.
-2. Create a new branch from the `develop` branch. Name it after the issue number (e.g. `194` or `193-fix-change-detection-bug`).
-3. Test your results before you finish the task.
-4. When you're done, push the changes to your branch. Create a PR from your branch to the develop branch. If you have any questions, feel free to discuss the issue on the pull request page or message your reviewer directly.
-5. The project manager will merge into the `develop` branch if everything looks good. During the code review, you may be asked to fix or improve something in your code.
-6. Once merged into `develop`, the changes will be pushed to the `master` branch.
+![](images/display-current-time-checkbox.png)
