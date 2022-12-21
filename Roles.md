@@ -27,14 +27,14 @@ Help us writing documentation for Open Genes infrastructure and features.
 
 ### Project Managers
 
-We need enthusiasts who can help us interact with a community. We have many things to do to start communicting with our
+We need enthusiasts who can help us interact with a community. We have many things to do to start communicating with our
 potential contributors. For example our core team has many tasks in a private Jira that we want to transfer to public
 Issues section on GitHub.
 
 #### How you can contribute:
 
 - Help us describing our tasks in a more clear and detail way for new contributors
-- Onboard volunteers people getting involwed
+- Onboard volunteers people getting involved
 - Check tasks status and notify reviewers
 
 ---
