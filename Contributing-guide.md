@@ -8,6 +8,7 @@
 - Consider joining the chat group if it's of interest to you
 - Read about the workflow for your particular role and project
 - Start working on your project and ask any questions you may have along the way
+- Check the CONTRIBUTING.md file in the project you are working on for helpful information
 
 ## Code of conduct
 
