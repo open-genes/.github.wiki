@@ -27,14 +27,20 @@ SPA (single page web application). We are planning to move towards PWA (Progress
 
 ### Backend
 
-#### API
+#### APIs
 
 The Open Genes API is a REST API with GET endpoints that return data from the database on genes, research and entities related to
 genes - diseases, orthologs, GO terms, protein categories, aging mechanisms, origin of the gene and its family, and
-other different categories. Description of endpoints and response formats can be read
-here: [https://open-genes.com/api/docs](https://open-genes.com/api/docs)
+other different categories. 
 
-#### [open-genes/open-genes-legacy-api](https://github.com/open-genes/open-genes-legacy-api)
+Historically we have two APIs: the Legacy API, which is currently deprecated and no longer receiving new features, and the Open Genes API, which we are actively developing and using. We are also transferring features from the Legacy API to the Open Genes API.
+
+Description of Open Genes API endpoints and response formats can be read in [Swagger](https://open-genes.com/api/docs).
+
+
+#### Legacy API (Deprecated) 
+
+[open-genes/open-genes-legacy-api](https://github.com/open-genes/open-genes-legacy-api)
 
 Legacy API in PHP 7 (Yii2). During development, the team was guided by the 12factor.net methodology. Dependencies
 are provided in Composer, the runtime configuration is set using .env. Project configuration (dsn for
@@ -47,9 +53,22 @@ The application is no longer supported at this time. Most of the endpoints have 
 endpoints is implemented in this old project. The redirect for the PHP API is made at the nginx config level. If Python API
 returns 404, then the request is passed to the PHP API.
 
-#### [open-genes/open-genes-api](https://github.com/open-genes/open-genes-api)
+#### Open Genes API 
+
+[open-genes/open-genes-api](https://github.com/open-genes/open-genes-api)
 
 New REST API in Python 3, developed on the FastAPI framework.
+
+##### Response Caching
+
+Caching works only for endpoints that are implemented in Python applications. There are some endpoints marked as `NotImplemented` which are legacy endpoints in PHP API, caching doesn’t work for them. And apparently, only 2xx answers are being cached.
+
+| Environment variable | Description                     | Example Value         |
+|----------------------|---------------------------------|-----------------------|
+| `CACHE_EXPIRE`       | Time in seconds                 | 172800                |
+| `CACHE_NAMESPACE`    | Any string                      | `open_genes_api`      |
+| `CACHE_SECRET_TOKEN` | Any string                      | `some_secret_token`   |
+
 
 #### Console scripts
 
